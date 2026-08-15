@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eco-Maxideka Costura Criativa | Moda Handmade</title>
+
+  <!-- Vinculo com o CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="logo">
+    <i class="fa-solid fa-scissors"></i>
+    Eco-Maxideka Costura Criativa
+  </div>
+
+  <nav id="menu">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#tendencias">Tendências</a></li>
+      <li><a href="#tutoriais">Tutoriais</a></li>
+      <li><a href="#artesanato">Artesanato</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <div class="icons">
+    <button id="darkMode" aria-label="Alternar modo escuro">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+
+    <button id="menuBtn" aria-label="Abrir menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO (HOME) ================= -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Moda Handmade & Eco-Maxideka</h1>
+    <p>
+      Descubra tendências, aprenda novas técnicas e inspire-se
+      com projetos artesanais sustentáveis.
+    </p>
+    <a href="#posts" class="btn">Explorar Blog</a>
+  </div>
+</section>
+
+<!-- ================= PESQUISA ================= -->
+<section class="search">
+  <input type="text" id="search" placeholder="Pesquisar artigo...">
+</section>
+
+<!-- ================= CATEGORIAS (TENDÊNCIAS) ================= -->
+<section class="categories" id="tendencias">
+  <button class="filter active" data-category="todos">Todos</button>
+  <button class="filter" data-category="costura">Costura</button>
+  <button class="filter" data-category="patchwork">Patchwork</button>
+  <button class="filter" data-category="macrame">Macramê</button>
+  <button class="filter" data-category="croche">Crochê</button>
+  <button class="filter" data-category="upcycling">Upcycling</button>
+  <button class="filter" data-category="moda">Moda</button>
+</section>
+
+<!-- ================= POSTS (TUTORIAIS) ================= -->
+<section class="posts" id="tutoriais">
+
+  <article class="card" data-category="costura">
+    <img src="assets/costura.jpeg" alt="Tendências de Costura">
+    <div class="content">
+      <span>Costura</span>
+      <h3>Tendências de Costura 2026</h3>
+      <p>Conheça as novidades da costura artesanal, tecidos naturais e moda sustentável.</p>
+      <button class="readMore">Ler mais</button>
+    </div>
+  </article>
+
+  <article class="card" data-category="costura">
+    <img src="assets/bolsa.jpeg" alt="Bolsa Artesanal">
+    <div class="content">
+      <span>Bolsas</span>
+      <h3>Bolsa Artesanal</h3>
+      <p>Tutorial completo para criar sua primeira bolsa artesanal.</p>
+      <button class="readMore">Ler mais</button>
+    </div>
+  </article>
+
+  <article class="card" data-category="macrame">
+    <img src="assets/macrame.jpeg" alt="Decoração Moderna em Macramê">
+    <div class="content">
+      <span>Macramê</span>
+      <h3>Decoração Moderna</h3>
+      <p>Aprenda peças decorativas usando macramê para ambientes modernos.</p>
+      <button class="readMore">Ler mais</button>
+    </div>
+  </article>
+
+  <article class="card" data-category="croche">
+    <img src="assets/croche.jpeg" alt="Crochê Contemporâneo">
+    <div class="content">
+      <span>Crochê</span>
+      <h3>Crochê Contemporâneo</h3>
+      <p>Novas tendências do crochê moderno.</p>
+      <button class="readMore">Ler mais</button>
+    </div>
+  </article>
+
+  <article class="card" data-category="upcycling">
+    <img src="assets/upcycling.jpeg" alt="Transforme Roupas Antigas">
+    <div class="content">
+      <span>Upcycling</span>
+      <h3>Transforme Roupas Antigas</h3>
+      <p>Aprenda como reutilizar roupas e criar novas peças exclusivas.</p>
+      <button class="readMore">Ler mais</button>
+    </div>
+  </article>
+
+  <article class="card" data-category="patchwork">
+    <img src="assets/patchwork.jpeg" alt="Patchwork Moderno">
+    <div class="content">
+      <span>Patchwork</span>
+      <h3>Patchwork Moderno</h3>
+      <p>Ideias criativas para decorar sua casa.</p>
+      <button class="readMore">Ler mais</button>
+    </div>
+  </article>
+
+</section>
+
+<!-- ================= ARTESANATO & SUSTENTABILIDADE ================= -->
+<section class="newsletter" id="artesanato">
+  <h2>Artesanato Sustentável</h2>
+  <p>
+    No Eco-Maxideka, acreditamos no poder da transformação através do artesanato. 
+    Cadastre-se para receber novos artigos, tutoriais e moldes gratuitos diretamente no seu e-mail.
+  </p>
+  <form>
+    <input type="email" placeholder="Digite seu e-mail" required>
+    <button type="submit">Inscrever-se</button>
+  </form>
+</section>
+
+<!-- ================= CONTATO ================= -->
+<section id="contato" class="contact">
+  <h2>Contato</h2>
+  <form>
+    <input type="text" placeholder="Nome" required>
+    <input type="email" placeholder="E-mail" required>
+    <textarea placeholder="Mensagem" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<!-- ================= RODAPÉ ================= -->
+<footer>
+  <div class="social">
+    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+  </div>
+  <p>© 2026 Eco-Maxideka Costura Criativa • Todos os direitos reservados</p>
+</footer>
+
+<!-- ================= BOTÃO TOPO ================= -->
+<button id="topBtn" aria-label="Voltar ao topo">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- Vinculo com o JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
